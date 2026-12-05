@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "lastVerified": "October 2026",
+    "sources": "Carrier USSD (*312#), NaijaSabi/Technext24 (Oct 2026), Vtyield CG Catalog (Oct 2026), NCC H1 2026 Report"
+  },
+  "paygRatesPerMB": {
+    "MTN": 3.07,
+    "Airtel": 4.60,
+    "Glo": 3.00,
+    "T2": 3.00
+  },
+  "networks": {
+    "MTN": {
+      "ussd": "*312#",
+      "plans": [
+        { "id": "mtn-cg-500", "name": "500MB Corporate Gifting", "channel": "VTU / CG", "price": 255, "daytimeGB": 0.5, "nightGB": 0, "days": 7 },
+        { "id": "mtn-ussd-500d", "name": "500MB Daily", "channel": "Direct USSD", "price": 350, "daytimeGB": 0.5, "nightGB": 0, "days": 1 },
+        { "id": "mtn-cg-1gb", "name": "1GB Corporate Gifting", "channel": "VTU / CG", "price": 410, "daytimeGB": 1.0, "nightGB": 0, "days": 30 },
+        { "id": "mtn-ussd-1gbd", "name": "1GB Daily", "channel": "Direct USSD", "price": 500, "daytimeGB": 1.0, "nightGB": 0, "days": 1 },
+        { "id": "mtn-ussd-1gbw", "name": "1GB Weekly", "channel": "Direct USSD", "price": 800, "daytimeGB": 1.0, "nightGB": 0, "days": 7 },
+        { "id": "mtn-cg-2gb", "name": "2GB Corporate Gifting", "channel": "VTU / CG", "price": 820, "daytimeGB": 2.0, "nightGB": 0, "days": 30 },
+        { "id": "mtn-ussd-2gbm", "name": "2GB Monthly", "channel": "Direct USSD", "price": 1500, "daytimeGB": 2.0, "nightGB": 0, "days": 30 },
+        { "id": "mtn-cg-5gb", "name": "5GB Corporate Gifting", "channel": "VTU / CG", "price": 1570, "daytimeGB": 5.0, "nightGB": 0, "days": 30 },
+        { "id": "mtn-ussd-7gbm", "name": "7GB Monthly", "channel": "Direct USSD", "price": 3500, "daytimeGB": 7.0, "nightGB": 2.0, "days": 30 },
+        { "id": "mtn-ussd-10gbm", "name": "10GB Monthly", "channel": "Direct USSD", "price": 4500, "daytimeGB": 10.0, "nightGB": 2.0, "days": 30 }
+      ]
+    },
+    "Airtel": {
+      "ussd": "*312#",
+      "plans": [
+        { "id": "air-ussd-500d", "name": "500MB Daily", "channel": "Direct USSD", "price": 350, "daytimeGB": 0.5, "nightGB": 0, "days": 1 },
+        { "id": "air-ussd-500w", "name": "500MB Weekly", "channel": "Direct USSD", "price": 500, "daytimeGB": 0.5, "nightGB": 0, "days": 7 },
+        { "id": "air-ussd-1gbw", "name": "1GB Weekly", "channel": "Direct USSD", "price": 800, "daytimeGB": 1.0, "nightGB": 0, "days": 7 },
+        { "id": "air-ussd-1.5w", "name": "1.5GB Weekly", "channel": "Direct USSD", "price": 1000, "daytimeGB": 1.5, "nightGB": 0, "days": 7 },
+        { "id": "air-ussd-2gbm", "name": "2GB Monthly", "channel": "Direct USSD", "price": 1500, "daytimeGB": 2.0, "nightGB": 2.0, "days": 30 },
+        { "id": "air-ussd-3gbm", "name": "3GB Monthly", "channel": "Direct USSD", "price": 2000, "daytimeGB": 3.0, "nightGB": 2.0, "days": 30 },
+        { "id": "air-ussd-8gbm", "name": "8GB Monthly", "channel": "Direct USSD", "price": 3000, "daytimeGB": 8.0, "nightGB": 2.0, "days": 30 },
+        { "id": "air-ussd-10gbm", "name": "10GB Monthly", "channel": "Direct USSD", "price": 4000, "daytimeGB": 10.0, "nightGB": 2.0, "days": 30 },
+        { "id": "air-ussd-13gbm", "name": "13GB Monthly", "channel": "Direct USSD", "price": 5000, "daytimeGB": 13.0, "nightGB": 2.0, "days": 30 }
+      ]
+    },
+    "Glo": {
+      "ussd": "*312#",
+      "nightTrapNote": "Many Glo monthly bundles split headline data into Daytime + Night (12am–5am). Real daytime cost per GB is much higher than the advertised total.",
+      "plans": [
+        { "id": "glo-ussd-1gbd", "name": "1GB Special (1 Day)", "channel": "Direct USSD", "price": 350, "daytimeGB": 1.0, "nightGB": 0, "days": 1 },
+        { "id": "glo-ussd-2gbd", "name": "2GB Special (1 Day)", "channel": "Direct USSD", "price": 500, "daytimeGB": 2.0, "nightGB": 0, "days": 1 },
+        { "id": "glo-ussd-2.6m", "name": "2.6GB Monthly (1.1GB Day + 1.5GB Night)", "channel": "Direct USSD", "price": 1000, "daytimeGB": 1.1, "nightGB": 1.5, "days": 30 },
+        { "id": "glo-ussd-5.2m", "name": "5.2GB Monthly (2.2GB Day + 3GB Night)", "channel": "Direct USSD", "price": 1500, "daytimeGB": 2.2, "nightGB": 3.0, "days": 30 },
+        { "id": "glo-ussd-6.25m", "name": "6.25GB Monthly (3.25GB Day + 3GB Night)", "channel": "Direct USSD", "price": 2000, "daytimeGB": 3.25, "nightGB": 3.0, "days": 30 },
+        { "id": "glo-ussd-10.5m", "name": "10.5GB Monthly (8.5GB Day + 2GB Night)", "channel": "Direct USSD", "price": 3000, "daytimeGB": 8.5, "nightGB": 2.0, "days": 30 },
+        { "id": "glo-ussd-16.5m", "name": "16.5GB Monthly (14.5GB Day + 2GB Night)", "channel": "Direct USSD", "price": 5000, "daytimeGB": 14.5, "nightGB": 2.0, "days": 30 }
+      ]
+    },
+    "T2": {
+      "ussd": "*229#",
+      "plans": [
+        { "id": "t2-ussd-250d", "name": "250MB Daily", "channel": "Direct USSD", "price": 200, "daytimeGB": 0.25, "nightGB": 0, "days": 1 },
+        { "id": "t2-ussd-650w", "name": "650MB + 100MB Social (Weekly)", "channel": "Direct USSD", "price": 500, "daytimeGB": 0.65, "nightGB": 0, "days": 7 },
+        { "id": "t2-ussd-2gbm", "name": "2GB Monthly", "channel": "Direct USSD", "price": 1000, "daytimeGB": 2.0, "nightGB": 0, "days": 30 },
+        { "id": "t2-ussd-3.2gbm", "name": "3.2GB Monthly", "channel": "Direct USSD", "price": 1500, "daytimeGB": 3.2, "nightGB": 0, "days": 30 },
+        { "id": "t2-ussd-4.5gbm", "name": "4.5GB Monthly", "channel": "Direct USSD", "price": 2000, "daytimeGB": 4.5, "nightGB": 0, "days": 30 },
+        { "id": "t2-ussd-8.4gbm", "name": "8.4GB Monthly", "channel": "Direct USSD", "price": 4000, "daytimeGB": 8.4, "nightGB": 0, "days": 30 }
+      ]
+    }
+  }
+}

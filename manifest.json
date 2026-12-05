@@ -1,0 +1,8 @@
+{
+  "name": "DataLeak NG",
+  "short_name": "DataLeak NG",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f5132"
+}
