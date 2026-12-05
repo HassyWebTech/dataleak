@@ -4,220 +4,327 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0f5132" />
-  <title>DataLeak NG — Stop Overpaying for Data</title>
+  <title>DataLeak NG — Your Daily Data Companion</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+    <body>
 
-  
+  <!-- ==================== LANDING PAGE ==================== -->
   <div id="landing-view">
-    <header class="lp-nav">
-      <div class="lp-brand">DataLeak <span>NG</span></div>
-      <button class="lp-nav-cta launch-app-btn">Launch App →</button>
-    </header>
-
-    <main class="lp-wrap">
-      
-      <section class="lp-hero">
-        <span class="lp-pill">Built for Nigerian Mobile Users · Works Offline</span>
-        <h1>Stop losing thousands to small data plans &amp; hidden drain.</h1>
-        <p class="lp-lead">
-          DataLeak NG audits your real spending habit, compares VTU/CG vs. Direct USSD tariffs, flags Glo night-data traps, and helps you stretch even <strong>₦500 in your pocket today</strong>.
-        </p>
-        <div class="lp-cta-group">
-          <button class="primary-btn launch-app-btn">Start Free Data Audit →</button>
-          <a href="#how-it-works" class="secondary-btn">See How It Works</a>
-        </div>
-      </section>
-
-    
-      <section class="lp-stats">
-        <div class="stat-card">
-          <strong>23,396+</strong>
-          <span>NCC H1 2026 depletion complaints</span>
-        </div>
-        <div class="stat-card">
-          <strong>2–4×</strong>
-          <span>Higher ₦/GB on small daily plans</span>
-        </div>
-        <div class="stat-card">
-          <strong>100%</strong>
-          <span>Offline-ready after first load</span>
-        </div>
-      </section>
-
-      
-      <section id="how-it-works" class="lp-section">
-        <span class="label-sm">How It Works</span>
-        <h2>Clarity in under 30 seconds</h2>
-        <div class="steps-grid">
-          <div class="step-card">
-            <span class="step-num">01</span>
-            <h3>Enter your cash or habit</h3>
-            <p>Tell us what's in your pocket today (e.g. ₦500) or how often you top up every week.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">02</span>
-            <h3>Expose the real cost</h3>
-            <p>See your true ₦/daytime GB, separate VTU/CG vs. USSD options, and spot hidden night-data splits.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">03</span>
-            <h3>Act &amp; track savings</h3>
-            <p>Dial carrier USSD in one tap, log your bundle countdown, and fix the 6 phone settings draining your data.</p>
-          </div>
-        </div>
-      </section>
-
-      
-      <section class="lp-section">
-        <span class="label-sm">Why DataLeak NG</span>
-        <h2>Built for real Nigerian cash flow</h2>
-        <div class="feature-list">
-          <div class="feature-item">
-            <strong>Cash-Flow Survival Mode</strong>
-            <p>No tone-deaf advice. Get the smartest move for ₦350, ₦500, or ₦1,000 today—plus honest pool &amp; bridge options.</p>
-          </div>
-          <div class="feature-item">
-            <strong>Zero SIM Access Required</strong>
-            <p>No bank logins, no carrier passwords, no tracking. Fast decision support grounded in verified Oct 2026 tariffs.</p>
-          </div>
-          <div class="feature-item">
-            <strong>Works Even When Data Finishes</strong>
-            <p>Cached as a lightweight PWA (&lt;30 KB) so you can check your next move even on 0 MB.</p>
-          </div>
-        </div>
-      </section>
-
-      
-      <section class="lp-final-cta">
-        <h2>Ready to stop the leak?</h2>
-        <p>Audit your MTN, Airtel, Glo, or T2 spend in 30 seconds.</p>
-        <button class="primary-btn launch-app-btn">Open DataLeak NG →</button>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p><strong>Honest Notice:</strong> Decision-support tool built on verified Oct 2026 carrier &amp; Vtyield tariff data. Confirm live prices via USSD or your VTU app before buying.</p>
-    </footer>
-  </div>
-
-  
-  <div id="app-view" class="hidden">
-    <header class="topbar">
-      <div class="topbar-left">
-        <button id="back-home-btn" class="icon-btn" title="Back to Home">← Home</button>
-        <div>
-          <h1>DataLeak NG</h1>
-          <p class="subtitle">Nigeria Data Survival &amp; Leak Audit</p>
-        </div>
+    <!-- Navigation -->
+    <nav class="lp-nav">
+      <div class="lp-brand">
+        <span class="lp-brand-mark">D</span>
+        <span class="lp-brand-text">DataLeak <em>NG</em></span>
       </div>
-      <span id="offline-badge" class="badge">Loading…</span>
-    </header>
-
-    <nav class="tabs" role="tablist">
-      <button class="tab active" data-tab="audit">1. Leak Audit</button>
-      <button class="tab" data-tab="ledger">2. Ledger</button>
-      <button class="tab" data-tab="drain">3. Drain Fix</button>
+      <button class="lp-nav-cta launch-app-btn">Open App →</button>
     </nav>
 
-    <main class="container">
-      
-      <section id="tab-audit" class="panel active">
-        <div class="mode-switch">
-          <button id="btn-mode-pocket" class="mode-btn active">I Only Have ₦X Today</button>
-          <button id="btn-mode-monthly" class="mode-btn">Monthly Leak Audit</button>
+    <!-- Hero Section -->
+    <section class="lp-hero">
+      <div class="lp-hero-inner">
+        <span class="lp-pill">Built for Nigerian mobile users · Works offline</span>
+        <h1 class="lp-hero-title">
+          Your data should not<br />
+          <span class="lp-hero-accent">disappear without a trace.</span>
+        </h1>
+        <p class="lp-hero-sub">
+          DataLeak NG is a daily companion that audits your spending habit,
+          finds the hidden leaks, and tells you exactly which bundle to buy—
+          even when you only have ₦500 in your pocket today.
+        </p>
+        <div class="lp-hero-actions">
+          <button class="lp-primary-btn launch-app-btn">Start Free Autopsy →</button>
+          <a href="#lp-how" class="lp-secondary-btn">See how it works</a>
         </div>
-
-        
-        <div id="view-pocket" class="card">
-          <h2>What's in your pocket today?</h2>
-          <p class="muted">No lectures about saving ₦10,000. Get the best bundle for the exact cash you have right now.</p>
-
-          <label>Network</label>
-          <select id="pocket-network">
-            <option value="MTN">MTN</option>
-            <option value="Airtel">Airtel</option>
-            <option value="Glo">Glo</option>
-            <option value="T2">T2 (9mobile)</option>
-          </select>
-
-          <label>Cash on hand (₦)</label>
-          <div class="chips">
-            <button type="button" class="chip" data-amt="350">₦350</button>
-            <button type="button" class="chip active" data-amt="500">₦500</button>
-            <button type="button" class="chip" data-amt="1000">₦1,000</button>
-            <button type="button" class="chip" data-amt="1570">₦1,570</button>
-            <button type="button" class="chip" data-amt="2000">₦2,000</button>
+        <div class="lp-hero-stats">
+          <div class="lp-stat">
+            <strong>23,396+</strong>
+            <span>NCC H1 2026 depletion complaints</span>
           </div>
-          <input type="number" id="pocket-amount" value="500" min="100" step="50" />
-
-          <button id="run-pocket-btn" class="primary-btn">Find My Best Option</button>
-        </div>
-
-     
-        <div id="view-monthly" class="card hidden">
-          <h2>Audit Your Monthly Spend</h2>
-          <p class="muted">See how much the "small-plan tax" is costing you every 30 days.</p>
-
-          <label>Network</label>
-          <select id="monthly-network">
-            <option value="MTN">MTN</option>
-            <option value="Airtel">Airtel</option>
-            <option value="Glo">Glo</option>
-            <option value="T2">T2 (9mobile)</option>
-          </select>
-
-          <label>What do you usually buy? (₦ per top-up)</label>
-          <input type="number" id="monthly-price" value="500" min="50" step="50" />
-
-          <label>How much data does that give? (GB, e.g. 0.5 or 1)</label>
-          <input type="number" id="monthly-gb" value="1" min="0.1" step="0.1" />
-
-          <label>How many times per week?</label>
-          <input type="number" id="monthly-freq" value="5" min="1" max="14" />
-
-          <button id="run-monthly-btn" class="primary-btn">Calculate My Leak</button>
-        </div>
-
-        <!-- AUDIT RESULTS -->
-        <div id="audit-output"></div>
-      </section>
-
-      <!-- TAB 2: ACTIVE BUNDLE & SAVINGS LEDGER -->
-      <section id="tab-ledger" class="panel">
-        <div class="card highlight-card">
-          <span class="label-sm">Cumulative Avoided Waste</span>
-          <div id="total-saved" class="big-num">₦0</div>
-          <p class="muted">Logged on this device from smarter bundle choices.</p>
-        </div>
-
-        <div id="active-bundle-box" class="card"></div>
-
-        <div class="card">
-          <div class="row-between">
-            <h2>Savings History</h2>
-            <button id="reset-ledger-btn" class="text-btn">Reset</button>
+          <div class="lp-stat">
+            <strong>30 sec</strong>
+            <span>To a forensic report</span>
           </div>
-          <ul id="ledger-list" class="ledger-list"></ul>
+          <div class="lp-stat">
+            <strong>100%</strong>
+            <span>Offline-ready after first load</span>
+          </div>
         </div>
-      </section>
+      </div>
+      <div class="lp-hero-glow"></div>
+    </section>
 
-      <!-- TAB 3: ONE-TIME HIDDEN DRAIN CHECKLIST -->
-      <section id="tab-drain" class="panel">
-        <div class="card">
-          <h2>One-Time Hidden Drain Fix</h2>
-          <p class="muted">NCC H1 2026 data logged 23,396 depletion complaints. Fix these 6 phone settings once to stop silent background drain.</p>
-          <div id="drain-list" class="drain-list"></div>
+    <!-- Why Section (Recova-inspired narrative) -->
+    <section class="lp-section lp-why">
+      <div class="lp-section-head">
+        <span class="lp-label">Why DataLeak NG</span>
+        <h2>Care shouldn't stop when the bundle ends.</h2>
+        <p class="lp-section-sub">
+          Your data is how you work, talk, and earn. When it disappears
+          silently, the loss is financial—not just technical. We built the
+          first consumer-side forensic tool for Nigerian mobile users.
+        </p>
+      </div>
+      <div class="lp-why-grid">
+        <div class="lp-why-card">
+          <span class="lp-why-icon">🔍</span>
+          <h3>See the leak, not just the price</h3>
+          <p>A forensic report names your top suspects—TikTok autoplay, WhatsApp groups, or the small-plan tax—so you stop guessing.</p>
         </div>
-      </section>
-    </main>
+        <div class="lp-why-card">
+          <span class="lp-why-icon">🛡️</span>
+          <h3>Fix it in minutes, not months</h3>
+          <p>Six targeted phone settings, each explained in one tap. Complete a mission and watch your Data Health Score move.</p>
+        </div>
+        <div class="lp-why-card">
+          <span class="lp-why-icon">📅</span>
+          <h3>A reason to return tomorrow</h3>
+          <p>Streaks, daily tips, bundle countdowns, and achievements. This is a habit, not a one-time calculator.</p>
+        </div>
+      </div>
+    </section>
 
-    <footer class="footer">
-      <p><strong>Honest Notice:</strong> Decision-support tool built on verified Oct 2026 carrier &amp; Vtyield tariff data. It does not connect to your SIM. Confirm live prices via USSD or your VTU app before buying.</p>
+    <!-- How It Works (NatalCare-inspired 3-step flow) -->
+    <section id="lp-how" class="lp-section lp-how">
+      <div class="lp-section-head">
+        <span class="lp-label">How It Works</span>
+        <h2>Clarity in three calm steps.</h2>
+      </div>
+      <div class="lp-how-steps">
+        <div class="lp-step">
+          <span class="lp-step-num">01</span>
+          <div class="lp-step-body">
+            <h3>Run the autopsy</h3>
+            <p>Four taps: network, cash in pocket, and what you use your phone for. No SIM access. No bank login.</p>
+          </div>
+        </div>
+        <div class="lp-step">
+          <span class="lp-step-num">02</span>
+          <div class="lp-step-body">
+            <h3>Neutralize the leaks</h3>
+            <p>Your report names the top three drains. The Fix Kit gives you the exact phone settings to turn them off.</p>
+          </div>
+        </div>
+        <div class="lp-step">
+          <span class="lp-step-num">03</span>
+          <div class="lp-step-body">
+            <h3>Track your survival</h3>
+            <p>Log your next bundle. Get a daily burn budget, a countdown, and a savings ledger that grows over time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Section (both references use this) -->
+    <section class="lp-section lp-trust">
+      <div class="lp-trust-head">
+        <span class="lp-label">Built With Care</span>
+        <h2>No tricks. No hidden tracking.</h2>
+      </div>
+      <div class="lp-trust-grid">
+        <div class="lp-trust-item">
+          <strong>Zero SIM access</strong>
+          <p>We never read your balance, airtime, or carrier account. You enter what you choose.</p>
+        </div>
+        <div class="lp-trust-item">
+          <strong>Offline-first</strong>
+          <p>The entire app is cached after the first visit. Use it with 0 MB left.</p>
+        </div>
+        <div class="lp-trust-item">
+          <strong>Verified tariffs</strong>
+          <p>Built on October 2026 carrier and Vtyield data. Confirm live prices before buying—we remind you every time.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="lp-final">
+      <div class="lp-final-inner">
+        <h2>Your next bundle deserves a plan.</h2>
+        <p>Audit your MTN, Airtel, Glo, or T2 spend in 30 seconds.</p>
+        <button class="lp-primary-btn launch-app-btn">Open DataLeak NG →</button>
+      </div>
+    </section>
+
+    <footer class="lp-footer">
+      <p><strong>Honest notice:</strong> Decision-support tool built on verified Oct 2026 carrier &amp; Vtyield tariff data. Does not access your SIM. Confirm live prices before purchase.</p>
     </footer>
   </div>
+
+  <!-- ==================== MAIN APP INTERFACE (unchanged) ==================== -->
+  <div id="app-view" class="hidden">
+  <header class="topbar">
+    <button id="back-home-btn" class="icon-btn">← Home</button>
+    <div>
+      <h1>DataLeak <span class="brand-ng">NG</span></h1>
+      <p class="subtitle">Daily Data Companion</p>
+    </div>
+    <div class="topbar-badges">
+      <span id="streak-pill" class="badge badge-streak">🔥 0-day streak</span>
+      <span id="offline-badge" class="badge">Offline Ready ✓</span>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="pulse">Pulse</button>
+    <button class="tab" data-tab="fix">Fix Kit</button>
+    <button class="tab" data-tab="survival">Survival</button>
+    <button class="tab" data-tab="trophies">Trophies</button>
+  </nav>
+
+  <main class="container">
+    <!-- ==================== TAB 1: DAILY PULSE (HOME) ==================== -->
+    <section id="tab-pulse" class="panel active">
+      <!-- Daily Pulse Hero Card -->
+      <div class="pulse-card">
+        <div class="pulse-header">
+          <div>
+            <span class="pulse-greeting" id="pulse-greeting">Good morning</span>
+            <h2 class="pulse-title" id="pulse-title">Let's check your data health.</h2>
+          </div>
+          <div class="ring-wrap">
+            <svg class="health-ring" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="34" stroke="#cde5d7" stroke-width="7" fill="none"/>
+              <circle id="ring-fill" cx="40" cy="40" r="34" stroke="url(#ringGrad)" stroke-width="7" fill="none"
+                      stroke-dasharray="213.6" stroke-dashoffset="213.6"
+                      transform="rotate(-90 40 40)" stroke-linecap="round"
+                      style="transition: stroke-dashoffset 0.9s cubic-bezier(0.34, 1.56, 0.64, 1);"/>
+              <defs>
+                <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0f5132"/>
+                  <stop offset="100%" stop-color="#22a76b"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="ring-label">
+              <span id="ring-pct" class="ring-pct">0%</span>
+              <span class="ring-sub">health</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pulse-bundle" id="pulse-bundle"></div>
+
+        <div class="pulse-tip">
+          <span class="tip-label">💡 Today's tip</span>
+          <p id="pulse-tip-text">Loading your tip…</p>
+        </div>
+
+        <button id="run-autopsy-btn" class="primary-btn">🔍 Run Daily Autopsy</button>
+      </div>
+
+      <!-- Autopsy Input Card (collapsed until CTA clicked) -->
+      <div id="autopsy-input-card" class="card hidden">
+        <h3>Quick Data Autopsy</h3>
+        <p class="muted">4 taps. Instant forensic report.</p>
+
+        <label>Network</label>
+        <select id="auto-network">
+          <option value="MTN">MTN</option>
+          <option value="Airtel">Airtel</option>
+          <option value="Glo">Glo</option>
+          <option value="T2">T2 (9mobile)</option>
+        </select>
+
+        <label>Cash in pocket today (₦)</label>
+        <div class="chips">
+          <button type="button" class="chip" data-amt="350">₦350</button>
+          <button type="button" class="chip active" data-amt="500">₦500</button>
+          <button type="button" class="chip" data-amt="1000">₦1,000</button>
+          <button type="button" class="chip" data-amt="1570">₦1,570</button>
+          <button type="button" class="chip" data-amt="2000">₦2,000</button>
+        </div>
+        <input type="number" id="auto-budget" value="500" min="100" step="50" />
+
+        <label>What describes your phone use? (tap all that apply)</label>
+        <div class="habit-grid" id="habit-grid">
+          <button type="button" class="habit-pill active" data-habit="tiktok">📱 TikTok / Reels</button>
+          <button type="button" class="habit-pill active" data-habit="whatsapp">💬 WhatsApp Groups</button>
+          <button type="button" class="habit-pill" data-habit="youtube">📺 YouTube</button>
+          <button type="button" class="habit-pill active" data-habit="dailies">💸 Daily Small Plans</button>
+          <button type="button" class="habit-pill" data-habit="updates">⚙️ Auto-Updates On</button>
+          <button type="button" class="habit-pill" data-habit="payg">⚠️ Browse on Airtime</button>
+        </div>
+
+        <button id="calculate-autopsy-btn" class="primary-btn">Generate Report →</button>
+      </div>
+
+      <!-- Autopsy Report Output -->
+      <div id="autopsy-report"></div>
+    </section>
+
+    <!-- ==================== TAB 2: FIX KIT ==================== -->
+    <section id="tab-fix" class="panel">
+      <div class="card highlight-card">
+        <div class="row-between">
+          <span class="label-sm">Leaks Neutralized</span>
+          <strong id="health-score-text" class="score-display">0/6</strong>
+        </div>
+        <div class="progress-track">
+          <div id="health-bar" class="progress-fill" style="width: 0%;"></div>
+        </div>
+        <p id="health-status-msg" class="muted" style="margin-top:8px; margin-bottom:0;">
+          Complete missions to lock down background leaks.
+        </p>
+      </div>
+
+      <div id="toast-banner" class="toast hidden"></div>
+
+      <div class="card">
+        <h2>Interactive Fix Kit</h2>
+        <p class="muted">Apply each setting on your phone, then tap the mission to mark it done.</p>
+        <div id="fix-list" class="drain-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: SURVIVAL TRACKER ==================== -->
+    <section id="tab-survival" class="panel">
+      <div class="card highlight-card">
+        <span class="label-sm">Cumulative Savings</span>
+        <div id="total-saved" class="big-num">₦0</div>
+        <p class="muted" style="margin-bottom:0;">Tracked locally from smarter bundle choices.</p>
+      </div>
+
+      <div id="active-bundle-box" class="card"></div>
+
+      <div class="card">
+        <div class="row-between">
+          <h2>Bundle Log</h2>
+          <button id="reset-ledger-btn" class="text-btn">Reset</button>
+        </div>
+        <ul id="ledger-list" class="ledger-list"></ul>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: TROPHIES ==================== -->
+    <section id="tab-trophies" class="panel">
+      <div class="card highlight-card">
+        <div class="row-between">
+          <div>
+            <span class="label-sm">Achievements</span>
+            <div class="big-num" id="achievement-count">0/9</div>
+          </div>
+          <div style="text-align:right;">
+            <span class="label-sm">Longest Streak</span>
+            <div class="big-num" id="longest-streak">0 days</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Your Badge Shelf</h2>
+        <p class="muted">Complete actions to unlock badges. Tap any badge to see how to earn it.</p>
+        <div id="achievement-grid" class="achievement-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Honest Notice:</strong> Decision-support tool built on verified Oct 2026 carrier &amp; Vtyield tariff data. Does not access your SIM. Confirm live prices before purchase.</p>
+  </footer>
 
   <script src="app.js"></script>
 </body>
