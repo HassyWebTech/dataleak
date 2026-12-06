@@ -1,3 +1,48 @@
+const MAVULY_APP_KEY = "pk_live_a459ecf92e2bfe4145d2a65039e12c59";
+const MAVULY_API_BASE = "https://api.mavuly.com/api/v1/hackathon/sdk";
+
+let mavulySessionId = null;
+let mavulyHeartbeatTimer = null;
+
+function getOrCreateDeviceId() {
+  let id = localStorage.getItem("dl_mavuly_device_id");
+  if (!id || id.length < 6) {
+    id = "dlng_" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+    localStorage.setItem("dl_mavuly_device_id", id);
+  }
+  return id;
+}
+
+async function trackMavulySessionStart() {
+  try {
+    const res = await fetch(`${MAVULY_API_BASE}/session-start`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        appKey: MAVULY_APP_KEY,
+        deviceId: getOrCreateDeviceId()
+      })
+    });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data.sessionId) {
+      mavulySessionId = data.sessionId;
+      startMavulyHeartbeat();
+    }
+  } catch (_) {}
+}
+
+function startMavulyHeartbeat() {
+  if (mavulyHeartbeatTimer) clearInterval(mavulyHeartbeatTimer);
+  mavulyHeartbeatTimer = setInterval(() => {
+    if (!mavulySessionId || document.visibilityState !== "visible") return;
+    fetch(`${MAVULY_API_BASE}/heartbeat`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sessionId: mavulySessionId })
+    }).catch(() => {});
+  }, 30000);
+}
 const MAVULY_SMART_LINK = "https://api.mavuly.com/api/v1/hackathon/launch/HAS3699";
 
 let TARIFFS = null;
