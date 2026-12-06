@@ -1,4 +1,4 @@
-const MAVULY_SMART_LINK = "https://api.mavuly.com/api/v1/hackathon/launch/YOUR_REFERRAL_CODE";
+const MAVULY_SMART_LINK = "https://api.mavuly.com/api/v1/hackathon/launch/HAS3699";
 
 let TARIFFS = null;
 
@@ -296,7 +296,7 @@ function runAutopsy() {
   }
 
   const shareText = encodeURIComponent(`My DataLeak NG autopsy: ${leakScore}% leak risk. Top suspect: ${topSuspectName}. Check yours: ${getShareUrl()}`);
-  html += `<a class="whatsapp-btn" href="https://wa.me/?text=${shareText}" target="_blank" rel="noopener">Share Autopsy on WhatsApp</a></div>`;
+  html += `<a class="whatsapp-btn" href="https://api.mavuly.com/api/v1/hackathon/launch/HAS3699" target="_blank" rel="noopener">Share Autopsy on WhatsApp</a></div>`;
 
   document.getElementById("autopsy-report").innerHTML = html;
 
